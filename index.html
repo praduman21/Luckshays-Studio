@@ -1,0 +1,1284 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luckshays Studio | Modern Salon & Beauty Studio — Sector 17, Gurugram</title>
+  <meta name="description" content="Luckshays Studio in Sector 17, Gurugram, Haryana — a modern luxury salon and beauty studio for precision haircuts, hair styling, hair colour, hair spa, hair treatments, skincare, and makeup." />
+  <meta name="keywords" content="Luckshays Studio, Sector 17 Gurugram salon, hair studio Gurgaon, haircut, hair colour, hair spa, makeup studio Gurugram, skincare salon Haryana" />
+  <meta property="og:title" content="Luckshays Studio | Sector 17, Gurugram" />
+  <meta property="og:description" content="Modern haircraft, bespoke styling, and refined beauty care in Sector 17, Gurugram." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_IN" />
+
+  <!-- Editorial Luxury Typography: Cormorant Garamond + Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome 6 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            charcoal: {
+              DEFAULT: '#1C1C1E',
+              deep: '#141416',
+              soft: '#262629',
+              muted: '#3A3A3E',
+            },
+            beige: {
+              DEFAULT: '#E8DFD1',
+              warm: '#D6C7B2',
+              light: '#F3EDE4',
+            },
+            ivory: '#FAF8F5',
+            gold: {
+              DEFAULT: '#B89B5E',
+              light: '#C5A869',
+              pale: '#DFC99B',
+              dark: '#967B42',
+            }
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            editorial: '0 20px 50px -20px rgba(20, 20, 22, 0.18)',
+            gold: '0 10px 30px -10px rgba(184, 155, 94, 0.35)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Sticky Glassmorphism Navigation */
+    .glass-charcoal {
+      background: rgba(20, 20, 22, 0.88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+
+    /* Hairline antique gold accent divider */
+    .gold-rule {
+      height: 1px;
+      background: linear-gradient(90deg, #B89B5E, rgba(184, 155, 94, 0.15));
+    }
+    .gold-rule-center {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, #B89B5E, transparent);
+    }
+
+    /* Subtle scroll reveal transitions */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Smooth FAQ Accordion */
+    .faq-body {
+      max-height: 0;
+      overflow: hidden;
+      opacity: 0;
+      transition: max-height 0.4s ease, opacity 0.3s ease;
+    }
+    .faq-item.open .faq-body {
+      max-height: 360px;
+      opacity: 1;
+    }
+    .faq-item.open .faq-plus {
+      transform: rotate(45deg);
+    }
+
+    /* Floating WhatsApp Button gentle pulse */
+    @keyframes goldPulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(197, 168, 105, 0.48); }
+      50% { box-shadow: 0 0 0 14px rgba(197, 168, 105, 0); }
+    }
+    .wa-pulse {
+      animation: goldPulse 2.8s infinite;
+    }
+  </style>
+</head>
+<body class="bg-ivory text-charcoal font-sans antialiased selection:bg-gold/30 selection:text-charcoal overflow-x-hidden">
+
+  <!-- =================================================================
+       1. STICKY GLASSMORPHISM NAVBAR
+  ================================================================== -->
+  <header id="navbar" class="fixed top-0 inset-x-0 z-50 glass-charcoal border-b border-white/10 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Wordmark -->
+        <a href="#home" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-10 h-10 rounded-full border border-gold/60 bg-charcoal text-gold-light flex items-center justify-center group-hover:bg-gold group-hover:text-charcoal-deep transition-all duration-300">
+            <span class="font-serif text-lg font-semibold tracking-tight">LS</span>
+          </div>
+          <div class="leading-tight">
+            <span class="block font-serif text-xl sm:text-2xl font-semibold text-ivory tracking-wide">Luckshays Studio</span>
+            <span class="block text-[10px] uppercase tracking-[0.22em] text-gold-light font-medium">Sector 17, Gurugram</span>
+          </div>
+        </a>
+
+        <!-- Desktop Nav Links -->
+        <nav class="hidden lg:flex items-center gap-6 text-[11px] uppercase tracking-[0.16em] font-medium text-beige/90" aria-label="Primary Navigation">
+          <a href="#about" class="hover:text-gold-light transition-colors">About</a>
+          <a href="#services" class="hover:text-gold-light transition-colors">Services</a>
+          <a href="#signature" class="hover:text-gold-light transition-colors">Signature</a>
+          <a href="#gallery" class="hover:text-gold-light transition-colors">Gallery</a>
+          <a href="#packages" class="hover:text-gold-light transition-colors">Packages</a>
+          <a href="#faq" class="hover:text-gold-light transition-colors">FAQ</a>
+          <a href="#contact" class="hover:text-gold-light transition-colors">Contact</a>
+        </nav>
+
+        <!-- Desktop CTA + Mobile Toggle -->
+        <div class="flex items-center gap-3">
+          <a href="#booking" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gold hover:bg-gold-light text-charcoal-deep text-xs uppercase tracking-wider font-semibold shadow-gold transition-all hover:-translate-y-0.5">
+            <span>Book Appointment</span>
+          </a>
+          <button id="mobile-menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false"
+            class="lg:hidden w-11 h-11 rounded-full border border-gold/40 text-gold-light flex items-center justify-center hover:bg-gold/10 transition-colors">
+            <i class="fa-solid fa-bars text-lg"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Hamburger Drawer -->
+    <div id="mobile-menu" class="lg:hidden hidden bg-charcoal-deep border-t border-gold/20 shadow-2xl">
+      <div class="px-5 py-6 space-y-1.5 text-xs uppercase tracking-[0.18em] font-medium text-beige">
+        <a href="#about" class="mobile-link block px-4 py-3 rounded-xl hover:bg-charcoal-soft hover:text-gold-light">About</a>
+        <a href="#services" class="mobile-link block px-4 py-3 rounded-xl hover:bg-charcoal-soft hover:text-gold-light">Services</a>
+        <a href="#signature" class="mobile-link block px-4 py-3 rounded-xl hover:bg-charcoal-soft hover:text-gold-light">Signature</a>
+        <a href="#gallery" class="mobile-link block px-4 py-3 rounded-xl hover:bg-charcoal-soft hover:text-gold-light">Gallery</a>
+        <a href="#packages" class="mobile-link block px-4 py-3 rounded-xl hover:bg-charcoal-soft hover:text-gold-light">Packages</a>
+        <a href="#faq" class="mobile-link block px-4 py-3 rounded-xl hover:bg-charcoal-soft hover:text-gold-light">FAQ</a>
+        <a href="#contact" class="mobile-link block px-4 py-3 rounded-xl hover:bg-charcoal-soft hover:text-gold-light">Contact</a>
+        <div class="pt-4">
+          <a href="#booking" class="mobile-link block text-center w-full px-6 py-3.5 rounded-full bg-gold hover:bg-gold-light text-charcoal-deep font-semibold">
+            Book Appointment
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =================================================================
+         HERO BANNER
+    ================================================================== -->
+    <section id="home" class="relative pt-20 min-h-[92vh] flex items-center bg-charcoal-deep overflow-hidden">
+      <!-- Background Photography -->
+      <div class="absolute inset-0">
+        <img
+          src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1920&q=85"
+          alt="Luxury hair salon styling and minimalist interior"
+          onerror="this.src='https://placehold.co/1920x1080/141416/C5A869?text=Luckshays+Studio'"
+          class="w-full h-full object-cover object-center opacity-50"
+        />
+        <div class="absolute inset-0 bg-gradient-to-r from-charcoal-deep via-charcoal-deep/85 to-charcoal-deep/30"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-charcoal-deep via-transparent to-transparent"></div>
+      </div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 w-full">
+        <div class="max-w-3xl space-y-7">
+          <!-- Eyebrow Badge -->
+          <div class="flex flex-wrap items-center gap-3">
+            <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-gold/50 bg-charcoal/70 backdrop-blur-md text-gold-light text-xs uppercase tracking-[0.22em] font-medium">
+              <span class="w-1.5 h-1.5 rounded-full bg-gold-light"></span>
+              Sector 17, Gurugram
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-white/15 bg-white/5 text-beige/80 text-[11px]">
+              Demo Preview &bull; Editable Content
+            </span>
+          </div>
+
+          <h1 class="font-serif text-5xl sm:text-6xl lg:text-7xl font-medium text-ivory leading-[1.06] tracking-tight">
+            Modern Haircraft &amp; <br class="hidden sm:block" />
+            <span class="italic text-gold-light font-normal">Bespoke Beauty</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-beige/85 max-w-2xl leading-relaxed font-light">
+            Welcome to <strong class="text-ivory font-medium">Luckshays Studio</strong> in Sector 17, Gurugram. A calm, contemporary salon and beauty destination crafted for precision haircuts, luminous colour, restorative hair care, skincare, and refined makeup.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <a href="#booking" class="inline-flex items-center gap-3 px-8 py-4 rounded-full bg-gold hover:bg-gold-light text-charcoal-deep text-xs sm:text-sm uppercase tracking-widest font-semibold shadow-gold transition-all hover:-translate-y-0.5">
+              <span>Book Appointment</span>
+              <i class="fa-solid fa-arrow-right text-xs"></i>
+            </a>
+            <a href="#services" class="inline-flex items-center gap-3 px-8 py-4 rounded-full border border-beige/35 hover:border-gold-light text-ivory hover:text-gold-light text-xs sm:text-sm uppercase tracking-widest font-medium backdrop-blur-sm transition-all">
+              <span>Explore Services</span>
+            </a>
+          </div>
+
+          <div class="pt-8 border-t border-white/10 flex flex-wrap gap-x-8 gap-y-3 text-xs uppercase tracking-[0.18em] text-beige/75">
+            <span class="flex items-center gap-2"><i class="fa-solid fa-scissors text-gold-light"></i> Haircraft</span>
+            <span class="flex items-center gap-2"><i class="fa-solid fa-palette text-gold-light"></i> Colour &amp; Spa</span>
+            <span class="flex items-center gap-2"><i class="fa-solid fa-wand-magic-sparkles text-gold-light"></i> Skincare &amp; Makeup</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         2. ABOUT LUCKSHAYS STUDIO
+    ================================================================== -->
+    <section id="about" class="py-24 lg:py-32 bg-ivory">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+          <!-- Left Photo -->
+          <div class="lg:col-span-6 reveal">
+            <div class="relative">
+              <div class="rounded-3xl overflow-hidden shadow-editorial bg-beige-light border border-beige-warm/60">
+                <img
+                  src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=1000&q=85"
+                  alt="Minimalist luxury salon interior (Demo Visual)"
+                  loading="lazy"
+                  onerror="this.src='https://placehold.co/1000x800/E8DFD1/1C1C1E?text=Studio+Interior'"
+                  class="w-full h-[420px] sm:h-[500px] object-cover hover:scale-105 transition-transform duration-700"
+                />
+              </div>
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-charcoal-deep/80 text-gold-pale text-[10px] uppercase tracking-widest font-semibold">
+                Demo Visual
+              </span>
+              <div class="hidden sm:block absolute -bottom-6 -right-4 bg-charcoal-deep text-ivory rounded-2xl p-6 shadow-2xl border border-gold/30 max-w-xs">
+                <p class="font-serif text-lg italic text-gold-light mb-1">Studio Philosophy</p>
+                <p class="text-xs text-beige/80 leading-relaxed">
+                  Clean aesthetics, unhurried consultations, and contemporary techniques tailored to your individual style.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Copy -->
+          <div class="lg:col-span-6 space-y-6 reveal">
+            <p class="text-xs uppercase tracking-[0.26em] text-gold-dark font-semibold">About Luckshays Studio</p>
+            <h2 class="font-serif text-4xl sm:text-5xl font-medium text-charcoal leading-[1.1]">
+              Crafted for Calm, Modern Luxury
+            </h2>
+            <div class="gold-rule w-24"></div>
+            <p class="text-charcoal/80 leading-relaxed text-base">
+              Located in <strong class="text-charcoal font-semibold">Sector 17, Gurugram</strong>, Luckshays Studio brings together precision hair styling, nourishing treatments, skincare, and makeup artistry in a serene, thoughtfully designed studio space.
+            </p>
+            <p class="text-charcoal/75 leading-relaxed text-sm sm:text-base">
+              Every appointment begins with a conversation about your goals, texture, and comfort. This website uses clearly labelled demo highlights and editable placeholder copy so verified studio details, team profiles, and policies can be updated effortlessly inside <code class="px-1.5 py-0.5 rounded bg-beige-light border border-beige-warm text-xs font-mono">STUDIO_CONFIG</code>.
+            </p>
+
+            <!-- Demo Highlights (No invented staff, awards, or reviews) -->
+            <div class="grid sm:grid-cols-2 gap-4 pt-3">
+              <div class="p-5 rounded-2xl bg-beige-light border border-beige-warm/70">
+                <p class="text-[10px] uppercase tracking-widest text-gold-dark font-bold mb-1">Demo Highlight</p>
+                <h3 class="font-serif text-xl font-semibold text-charcoal">Tailored Consultations</h3>
+                <p class="text-xs text-charcoal/70 mt-1 leading-relaxed">Style guidance matched to your face shape, hair texture, and lifestyle.</p>
+              </div>
+              <div class="p-5 rounded-2xl bg-beige-light border border-beige-warm/70">
+                <p class="text-[10px] uppercase tracking-widest text-gold-dark font-bold mb-1">Demo Highlight</p>
+                <h3 class="font-serif text-xl font-semibold text-charcoal">Hygienic Sanctuary</h3>
+                <p class="text-xs text-charcoal/70 mt-1 leading-relaxed">Clean, organized stations crafted for a relaxed salon experience.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         3. SERVICES (EDITABLE IMAGE CARDS + FILTER TABS)
+    ================================================================== -->
+    <section id="services" class="py-24 lg:py-32 bg-beige-light border-y border-beige-warm/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto space-y-4 mb-12 reveal">
+          <p class="text-xs uppercase tracking-[0.26em] text-gold-dark font-semibold">Our Menu</p>
+          <h2 class="font-serif text-4xl sm:text-5xl font-medium text-charcoal">Studio Services</h2>
+          <p class="text-sm sm:text-base text-charcoal/75">
+            Filter by category or click <strong class="text-charcoal">Book Service</strong> on any card to pre-select it in the appointment form below.
+          </p>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div id="service-filters" class="flex flex-wrap items-center justify-center gap-2.5 mb-12 reveal"></div>
+
+        <!-- Services Grid -->
+        <div id="services-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 reveal"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         4. SIGNATURE SERVICES (DARK CHARCOAL SHOWCASE)
+    ================================================================== -->
+    <section id="signature" class="py-24 lg:py-32 bg-charcoal-deep text-ivory relative overflow-hidden">
+      <div class="absolute -top-32 -right-32 w-96 h-96 rounded-full bg-gold/10 blur-3xl pointer-events-none"></div>
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14 reveal">
+          <div class="max-w-2xl space-y-3">
+            <p class="text-xs uppercase tracking-[0.26em] text-gold-light font-semibold">Curated Experiences</p>
+            <h2 class="font-serif text-4xl sm:text-5xl font-medium">Signature Services</h2>
+            <p class="text-sm sm:text-base text-beige/75">
+              Elevated studio experiences illustrated with sample descriptions and demo stock photography.
+            </p>
+          </div>
+          <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-gold/40 text-gold-light text-[11px] uppercase tracking-widest font-semibold self-start md:self-auto">
+            Sample Descriptions &bull; Editable
+          </span>
+        </div>
+
+        <div id="signature-grid" class="grid md:grid-cols-2 gap-8 reveal"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         5. PORTFOLIO GALLERY (FILTERABLE + LIGHTBOX)
+    ================================================================== -->
+    <section id="gallery" class="py-24 lg:py-32 bg-ivory">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto space-y-4 mb-10 reveal">
+          <p class="text-xs uppercase tracking-[0.26em] text-gold-dark font-semibold">Visual Lookbook</p>
+          <h2 class="font-serif text-4xl sm:text-5xl font-medium text-charcoal">Portfolio Gallery</h2>
+          <p class="text-sm text-charcoal/75">
+            All photographs are <strong class="text-charcoal">demo / sample visuals</strong>. Click any image to open the fullscreen gallery viewer with keyboard and arrow navigation.
+          </p>
+        </div>
+
+        <!-- Gallery Filter Tabs -->
+        <div id="gallery-filters" class="flex flex-wrap items-center justify-center gap-2.5 mb-12 reveal"></div>
+
+        <!-- Gallery Grid -->
+        <div id="gallery-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 reveal"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         6. PACKAGES & OFFERS (EDITABLE PRICING)
+    ================================================================== -->
+    <section id="packages" class="py-24 lg:py-32 bg-beige-light border-y border-beige-warm/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto space-y-4 mb-16 reveal">
+          <span class="inline-block px-4 py-1 rounded-full bg-white border border-gold/40 text-gold-dark text-[11px] uppercase tracking-widest font-semibold">
+            Editable Demo Prices &bull; No Actual Pricing Invented
+          </span>
+          <h2 class="font-serif text-4xl sm:text-5xl font-medium text-charcoal">Packages &amp; Offers</h2>
+          <p class="text-sm sm:text-base text-charcoal/75">
+            Placeholder package tiers designed to be customized with verified studio pricing and inclusions inside <code class="px-1.5 py-0.5 rounded bg-white border border-beige-warm text-xs font-mono">STUDIO_CONFIG</code>.
+          </p>
+        </div>
+
+        <div id="packages-grid" class="grid md:grid-cols-3 gap-8 items-stretch reveal"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         7. WHY CHOOSE US
+    ================================================================== -->
+    <section class="py-20 lg:py-24 bg-ivory">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto space-y-3 mb-14 reveal">
+          <p class="text-xs uppercase tracking-[0.26em] text-gold-dark font-semibold">The Studio Standard</p>
+          <h2 class="font-serif text-4xl sm:text-5xl font-medium text-charcoal">Why Choose Us</h2>
+        </div>
+
+        <div id="why-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 reveal"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         8. APPOINTMENT BOOKING FORM
+    ================================================================== -->
+    <section id="booking" class="py-24 lg:py-32 bg-charcoal-deep text-ivory">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-ivory text-charcoal rounded-3xl overflow-hidden shadow-2xl border border-gold/30 grid lg:grid-cols-12">
+          <!-- Left Warm Beige Info Column -->
+          <div class="lg:col-span-5 bg-beige p-8 sm:p-12 flex flex-col justify-between space-y-8">
+            <div class="space-y-5">
+              <p class="text-xs uppercase tracking-[0.24em] text-gold-dark font-semibold">Appointments</p>
+              <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-charcoal leading-tight">
+                Reserve Your Studio Session
+              </h2>
+              <div class="gold-rule w-20"></div>
+              <p class="text-sm text-charcoal/80 leading-relaxed">
+                Complete your preferred service, date, and time window. Submitting formats a clear WhatsApp booking enquiry ready to review or send.
+              </p>
+            </div>
+
+            <div class="space-y-4 pt-6 border-t border-charcoal/10">
+              <div>
+                <p class="text-[11px] uppercase tracking-wider text-charcoal/60 font-semibold">Publicly Listed Phone</p>
+                <a id="booking-phone-link" href="tel:+917790989370" class="font-mono text-lg font-semibold text-charcoal hover:text-gold-dark transition-colors"></a>
+              </div>
+              <div id="wa-config-notice" class="p-4 rounded-2xl bg-white/80 border border-gold/30 text-xs text-charcoal/80 leading-relaxed">
+                <strong class="text-gold-dark block mb-1"><i class="fa-solid fa-circle-info mr-1"></i>WhatsApp Verification Pending</strong>
+                Confirm whether <span class="font-mono font-semibold">+91 77909 89370</span> supports WhatsApp before setting <code class="font-mono">whatsappConfirmed: true</code> in <code class="font-mono">STUDIO_CONFIG</code>.
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Ivory Booking Form -->
+          <div class="lg:col-span-7 p-8 sm:p-12 bg-ivory">
+            <form id="booking-form" class="space-y-5" novalidate>
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="customerName" class="block text-xs uppercase tracking-wider font-semibold text-charcoal mb-2">Customer Name <span class="text-rose-600">*</span></label>
+                  <input type="text" id="customerName" required placeholder="Your full name"
+                    class="w-full px-4 py-3 rounded-xl border border-beige-warm bg-white text-sm focus:outline-none focus:ring-2 focus:ring-gold/50 focus:border-gold transition" />
+                  <p id="err-name" class="hidden text-xs text-rose-600 mt-1">Please enter your name.</p>
+                </div>
+                <div>
+                  <label for="customerPhone" class="block text-xs uppercase tracking-wider font-semibold text-charcoal mb-2">Phone Number <span class="text-rose-600">*</span></label>
+                  <input type="tel" id="customerPhone" required placeholder="e.g. +91 98XXXXXX00"
+                    class="w-full px-4 py-3 rounded-xl border border-beige-warm bg-white text-sm focus:outline-none focus:ring-2 focus:ring-gold/50 focus:border-gold transition" />
+                  <p id="err-phone" class="hidden text-xs text-rose-600 mt-1">Please enter a valid phone number.</p>
+                </div>
+              </div>
+
+              <div>
+                <label for="serviceSelect" class="block text-xs uppercase tracking-wider font-semibold text-charcoal mb-2">Service</label>
+                <select id="serviceSelect"
+                  class="w-full px-4 py-3 rounded-xl border border-beige-warm bg-white text-sm focus:outline-none focus:ring-2 focus:ring-gold/50 focus:border-gold transition">
+                </select>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="prefDate" class="block text-xs uppercase tracking-wider font-semibold text-charcoal mb-2">Preferred Date</label>
+                  <input type="date" id="prefDate"
+                    class="w-full px-4 py-3 rounded-xl border border-beige-warm bg-white text-sm focus:outline-none focus:ring-2 focus:ring-gold/50 focus:border-gold transition" />
+                </div>
+                <div>
+                  <label for="prefTime" class="block text-xs uppercase tracking-wider font-semibold text-charcoal mb-2">Preferred Time</label>
+                  <select id="prefTime"
+                    class="w-full px-4 py-3 rounded-xl border border-beige-warm bg-white text-sm focus:outline-none focus:ring-2 focus:ring-gold/50 focus:border-gold transition">
+                    <option value="Morning">Morning (Confirm timing)</option>
+                    <option value="Afternoon">Afternoon (Confirm timing)</option>
+                    <option value="Evening">Evening (Confirm timing)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="bookingMessage" class="block text-xs uppercase tracking-wider font-semibold text-charcoal mb-2">Message (Optional)</label>
+                <textarea id="bookingMessage" rows="3" placeholder="Share any style goals, hair history, or questions..."
+                  class="w-full px-4 py-3 rounded-xl border border-beige-warm bg-white text-sm focus:outline-none focus:ring-2 focus:ring-gold/50 focus:border-gold transition resize-none"></textarea>
+              </div>
+
+              <button type="submit"
+                class="w-full inline-flex items-center justify-center gap-3 px-6 py-4 rounded-full bg-charcoal-deep hover:bg-charcoal text-gold-light text-xs sm:text-sm uppercase tracking-widest font-semibold shadow-lg transition-all hover:-translate-y-0.5">
+                <i class="fa-brands fa-whatsapp text-xl"></i>
+                <span>Prepare Appointment Enquiry</span>
+              </button>
+            </form>
+
+            <!-- Graceful Inline Confirmation State -->
+            <div id="booking-result" class="hidden mt-6 p-6 rounded-2xl bg-beige-light border border-gold/40 space-y-4">
+              <div class="flex items-center gap-2 text-charcoal font-semibold text-sm">
+                <i class="fa-solid fa-circle-check text-gold-dark"></i>
+                <span id="booking-result-title">Enquiry Ready</span>
+              </div>
+              <pre id="booking-preview-text" class="text-xs bg-white p-4 rounded-xl border border-beige-warm whitespace-pre-wrap font-sans text-charcoal/90 leading-relaxed"></pre>
+              <div class="flex flex-wrap gap-3">
+                <button id="copy-enquiry-btn" type="button"
+                  class="px-5 py-2.5 rounded-full bg-charcoal text-ivory text-xs uppercase tracking-wider font-semibold hover:bg-charcoal-soft transition-colors">
+                  Copy Enquiry
+                </button>
+                <a id="call-direct-link" href="tel:+917790989370"
+                  class="px-5 py-2.5 rounded-full border border-charcoal/25 text-charcoal text-xs uppercase tracking-wider font-semibold hover:bg-white transition-colors">
+                  Call +91 77909 89370
+                </a>
+                <a id="open-wa-anyway-link" href="#" target="_blank" rel="noopener noreferrer"
+                  class="px-5 py-2.5 rounded-full bg-gold text-charcoal-deep text-xs uppercase tracking-wider font-semibold hover:bg-gold-light transition-colors">
+                  Open WhatsApp Anyway
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         9. FAQs
+    ================================================================== -->
+    <section id="faq" class="py-24 lg:py-32 bg-ivory">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center space-y-4 mb-14 reveal">
+          <p class="text-xs uppercase tracking-[0.26em] text-gold-dark font-semibold">Need Help?</p>
+          <h2 class="font-serif text-4xl sm:text-5xl font-medium text-charcoal">Frequently Asked Questions</h2>
+          <p class="text-sm text-charcoal/70">Answers marked as demo placeholders should be updated with official studio policies.</p>
+        </div>
+
+        <div id="faq-list" class="space-y-4 reveal"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         10. CONTACT SECTION
+    ================================================================== -->
+    <section id="contact" class="py-24 lg:py-32 bg-beige-light border-t border-beige-warm/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-8 items-stretch">
+          <!-- Contact Card -->
+          <div class="lg:col-span-5 bg-white rounded-3xl p-8 sm:p-10 border border-beige-warm/70 shadow-editorial flex flex-col justify-between reveal">
+            <div class="space-y-6">
+              <div>
+                <p class="text-xs uppercase tracking-[0.26em] text-gold-dark font-semibold mb-2">Contact</p>
+                <h2 class="font-serif text-4xl font-medium text-charcoal">Visit Luckshays Studio</h2>
+              </div>
+
+              <div class="space-y-5 text-sm">
+                <div class="flex items-start gap-4">
+                  <div class="w-10 h-10 rounded-full bg-beige-light text-gold-dark flex items-center justify-center shrink-0">
+                    <i class="fa-solid fa-location-dot"></i>
+                  </div>
+                  <div>
+                    <p class="font-semibold text-charcoal">Location (Editable)</p>
+                    <p id="contact-location" class="text-charcoal/75 mt-0.5"></p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-4">
+                  <div class="w-10 h-10 rounded-full bg-beige-light text-gold-dark flex items-center justify-center shrink-0">
+                    <i class="fa-solid fa-phone"></i>
+                  </div>
+                  <div>
+                    <p class="font-semibold text-charcoal">Publicly Listed Phone</p>
+                    <a id="contact-phone" href="tel:+917790989370" class="text-charcoal/80 hover:text-gold-dark font-mono mt-0.5 block"></a>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-4">
+                  <div class="w-10 h-10 rounded-full bg-beige-light text-gold-dark flex items-center justify-center shrink-0">
+                    <i class="fa-solid fa-envelope"></i>
+                  </div>
+                  <div>
+                    <p class="font-semibold text-charcoal">Email (Placeholder)</p>
+                    <p id="contact-email" class="text-charcoal/75 mt-0.5"></p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-4">
+                  <div class="w-10 h-10 rounded-full bg-beige-light text-gold-dark flex items-center justify-center shrink-0">
+                    <i class="fa-regular fa-clock"></i>
+                  </div>
+                  <div>
+                    <p class="font-semibold text-charcoal">Opening Hours</p>
+                    <p id="contact-timings" class="text-charcoal/75 mt-0.5"></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Social Links Placeholders -->
+            <div class="pt-8 border-t border-beige-warm/60 mt-8 flex items-center justify-between">
+              <span class="text-xs uppercase tracking-wider text-charcoal/60 font-semibold">Social (Placeholder)</span>
+              <div class="flex items-center gap-2.5">
+                <a href="#" aria-label="Instagram placeholder" class="w-9 h-9 rounded-full bg-beige-light hover:bg-gold hover:text-charcoal-deep text-charcoal flex items-center justify-center transition-colors">
+                  <i class="fa-brands fa-instagram text-sm"></i>
+                </a>
+                <a href="#" aria-label="Facebook placeholder" class="w-9 h-9 rounded-full bg-beige-light hover:bg-gold hover:text-charcoal-deep text-charcoal flex items-center justify-center transition-colors">
+                  <i class="fa-brands fa-facebook-f text-sm"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sector 17 Map Placeholder -->
+          <div class="lg:col-span-7 reveal">
+            <div class="h-full min-h-[380px] rounded-3xl overflow-hidden bg-charcoal-deep border border-gold/25 shadow-editorial flex flex-col items-center justify-center p-8 text-center text-ivory">
+              <div class="w-16 h-16 rounded-full border border-gold/50 bg-charcoal text-gold-light flex items-center justify-center mb-5">
+                <i class="fa-solid fa-map-location-dot text-2xl"></i>
+              </div>
+              <h3 class="font-serif text-3xl font-medium mb-2">Sector 17, Gurugram Map</h3>
+              <p class="text-sm text-beige/80 max-w-md mb-6 leading-relaxed">
+                Map placeholder for <strong>Sector 17, Gurugram, Haryana, India</strong>. Replace this panel with the verified Google Maps embed iframe when the full street address is confirmed.
+              </p>
+              <a href="https://maps.google.com/?q=Sector+17,+Gurugram,+Haryana,+India" target="_blank" rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 px-7 py-3 rounded-full bg-gold hover:bg-gold-light text-charcoal-deep text-xs uppercase tracking-widest font-semibold transition-all">
+                <i class="fa-solid fa-location-arrow"></i>
+                <span>Open Sector 17 in Google Maps</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =================================================================
+       11. PREMIUM FOOTER
+  ================================================================== -->
+  <footer class="bg-charcoal-deep text-beige pt-16 pb-10 border-t border-gold/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+        <!-- Brand -->
+        <div class="space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full border border-gold/60 text-gold-light flex items-center justify-center">
+              <span class="font-serif text-lg font-semibold">LS</span>
+            </div>
+            <div>
+              <span class="block font-serif text-xl font-semibold text-ivory">Luckshays Studio</span>
+              <span class="block text-[10px] uppercase tracking-[0.2em] text-gold-light">Sector 17, Gurugram</span>
+            </div>
+          </div>
+          <p class="text-xs leading-relaxed text-beige/70">
+            Modern haircraft, bespoke styling, skincare, and makeup artistry in Sector 17, Gurugram, Haryana.
+          </p>
+          <div class="flex items-center gap-3 pt-1">
+            <a href="#" aria-label="Instagram placeholder" class="w-9 h-9 rounded-full border border-white/15 hover:border-gold-light text-beige hover:text-gold-light flex items-center justify-center transition-colors">
+              <i class="fa-brands fa-instagram text-sm"></i>
+            </a>
+            <a href="#" aria-label="Facebook placeholder" class="w-9 h-9 rounded-full border border-white/15 hover:border-gold-light text-beige hover:text-gold-light flex items-center justify-center transition-colors">
+              <i class="fa-brands fa-facebook-f text-sm"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="text-xs uppercase tracking-[0.2em] text-gold-light font-semibold mb-4">Quick Links</h4>
+          <ul class="space-y-2.5 text-sm text-beige/75">
+            <li><a href="#about" class="hover:text-gold-light transition-colors">About Studio</a></li>
+            <li><a href="#services" class="hover:text-gold-light transition-colors">Services</a></li>
+            <li><a href="#signature" class="hover:text-gold-light transition-colors">Signature Services</a></li>
+            <li><a href="#gallery" class="hover:text-gold-light transition-colors">Portfolio Gallery</a></li>
+            <li><a href="#packages" class="hover:text-gold-light transition-colors">Packages</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Summary -->
+        <div>
+          <h4 class="text-xs uppercase tracking-[0.2em] text-gold-light font-semibold mb-4">Contact Summary</h4>
+          <ul class="space-y-2.5 text-sm text-beige/75">
+            <li id="footer-location"></li>
+            <li><a href="tel:+917790989370" class="font-mono hover:text-gold-light transition-colors">+91 77909 89370</a></li>
+            <li id="footer-timings" class="text-xs text-beige/60"></li>
+          </ul>
+        </div>
+
+        <!-- Demo Content Notice -->
+        <div class="space-y-3">
+          <h4 class="text-xs uppercase tracking-[0.2em] text-gold-light font-semibold">Demo Content Notice</h4>
+          <p class="text-[11px] leading-relaxed text-beige/65">
+            All photography, package pricing placeholders, and sample descriptions are demo content. No actual prices, staff names, customer reviews, offers, or working hours are fabricated.
+          </p>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-beige/50">
+        <p>&copy; <span id="year">2027</span> Luckshays Studio. All rights reserved.</p>
+        <p>Sector 17, Gurugram, Haryana, India</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =================================================================
+       FLOATING WHATSAPP BUTTON (RESPECTS STUDIO_CONFIG.whatsappConfirmed)
+  ================================================================== -->
+  <button id="floating-wa-btn" type="button" aria-label="WhatsApp Enquiry"
+    class="wa-pulse fixed bottom-6 right-6 z-40 w-14 h-14 rounded-full bg-gold hover:bg-gold-light text-charcoal-deep flex items-center justify-center shadow-2xl transition-transform hover:scale-105">
+    <i class="fa-brands fa-whatsapp text-3xl"></i>
+  </button>
+
+  <!-- =================================================================
+       PORTFOLIO LIGHTBOX MODAL (WITH NEXT / PREV NAVIGATION)
+  ================================================================== -->
+  <div id="lightbox" class="fixed inset-0 z-[100] hidden bg-charcoal-deep/95 backdrop-blur-md flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-label="Portfolio Lightbox">
+    <button id="lightbox-close" type="button" aria-label="Close lightbox"
+      class="absolute top-5 right-5 w-11 h-11 rounded-full border border-gold/40 text-gold-light hover:bg-gold hover:text-charcoal-deep flex items-center justify-center transition-colors">
+      <i class="fa-solid fa-xmark text-xl"></i>
+    </button>
+
+    <button id="lightbox-prev" type="button" aria-label="Previous image"
+      class="absolute left-3 sm:left-6 w-11 h-11 rounded-full border border-gold/40 bg-charcoal/80 text-gold-light hover:bg-gold hover:text-charcoal-deep flex items-center justify-center transition-colors">
+      <i class="fa-solid fa-chevron-left"></i>
+    </button>
+
+    <div class="max-w-4xl w-full text-center px-12">
+      <img id="lightbox-img" src="" alt="" class="max-h-[78vh] w-auto mx-auto rounded-2xl shadow-2xl border border-white/10" />
+      <p id="lightbox-caption" class="font-serif text-xl sm:text-2xl text-gold-pale mt-4"></p>
+      <p id="lightbox-meta" class="text-xs uppercase tracking-widest text-beige/60 mt-1"></p>
+    </div>
+
+    <button id="lightbox-next" type="button" aria-label="Next image"
+      class="absolute right-3 sm:right-6 w-11 h-11 rounded-full border border-gold/40 bg-charcoal/80 text-gold-light hover:bg-gold hover:text-charcoal-deep flex items-center justify-center transition-colors">
+      <i class="fa-solid fa-chevron-right"></i>
+    </button>
+  </div>
+
+  <!-- =================================================================
+       FLOATING WA PREVIEW MODAL (WHEN whatsappConfirmed IS FALSE)
+  ================================================================== -->
+  <div id="wa-modal" class="fixed inset-0 z-[100] hidden bg-charcoal-deep/80 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-ivory rounded-3xl max-w-md w-full p-7 shadow-2xl border border-gold/40 space-y-4">
+      <div class="flex items-start justify-between">
+        <div>
+          <p class="text-[10px] uppercase tracking-widest text-gold-dark font-bold">Preview Mode</p>
+          <h3 class="font-serif text-2xl font-semibold text-charcoal">WhatsApp Enquiry</h3>
+        </div>
+        <button id="wa-modal-close" type="button" aria-label="Close modal" class="w-9 h-9 rounded-full hover:bg-beige text-charcoal/70 flex items-center justify-center">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <p class="text-xs text-charcoal/75 leading-relaxed">
+        The publicly listed number <strong class="font-mono text-charcoal">+91 77909 89370</strong> is not yet confirmed as WhatsApp-enabled in <code class="font-mono">STUDIO_CONFIG</code>. You can copy the enquiry message, call directly, or open WhatsApp anyway.
+      </p>
+      <div class="flex flex-col gap-2.5 pt-2">
+        <a id="wa-modal-call" href="tel:+917790989370" class="w-full text-center px-5 py-3 rounded-full bg-charcoal text-ivory text-xs uppercase tracking-widest font-semibold hover:bg-charcoal-soft transition-colors">
+          Call +91 77909 89370
+        </a>
+        <a id="wa-modal-open" href="#" target="_blank" rel="noopener noreferrer" class="w-full text-center px-5 py-3 rounded-full bg-gold text-charcoal-deep text-xs uppercase tracking-widest font-semibold hover:bg-gold-light transition-colors">
+          Open WhatsApp Anyway
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- =================================================================
+       CENTRALIZED STUDIO_CONFIG & APPLICATION LOGIC
+  ================================================================== -->
+  <script>
+    /**
+     * =================================================================
+     * STUDIO_CONFIG — Edit all Luckshays Studio details in one place
+     * =================================================================
+     */
+    const STUDIO_CONFIG = {
+      name: "Luckshays Studio",
+      location: "Sector 17, Gurugram, Haryana, India",
+      phone: "+91 77909 89370",
+      whatsappNumber: "917790989370",
+      // Toggle to `true` once confirmed that +91 77909 89370 supports WhatsApp
+      whatsappConfirmed: false,
+      timings: "Timings to be updated (Demo Placeholder)",
+      email: "concierge@luckshaysstudio.example",
+
+      // 7 Editable Services
+      services: [
+        {
+          category: "Hair",
+          title: "Haircut",
+          description: "Precision cuts and tailored shaping suited to your hair texture and personal style.",
+          image: "https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=800&q=85"
+        },
+        {
+          category: "Hair",
+          title: "Hair Styling",
+          description: "Polished blow-dries, effortless waves, and occasion styling for a refined finish.",
+          image: "https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=800&q=85"
+        },
+        {
+          category: "Colour",
+          title: "Hair Colour",
+          description: "Global colour, dimensional highlights, and glossing tailored to complement your tone.",
+          image: "https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=800&q=85"
+        },
+        {
+          category: "Spa & Care",
+          title: "Hair Spa",
+          description: "Restorative conditioning rituals designed to soothe the scalp and refresh tired strands.",
+          image: "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=800&q=85"
+        },
+        {
+          category: "Spa & Care",
+          title: "Hair Treatments",
+          description: "Targeted care consultations for smoothness, nourishment, and long-term hair wellness.",
+          image: "https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=800&q=85"
+        },
+        {
+          category: "Beauty",
+          title: "Skincare",
+          description: "Calming facial and skincare routines focused on clean, hydrated, radiant skin.",
+          image: "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=85"
+        },
+        {
+          category: "Beauty",
+          title: "Makeup",
+          description: "Contemporary occasion, party, and editorial makeup crafted for natural elegance.",
+          image: "https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=800&q=85"
+        }
+      ],
+
+      // 4 Signature Studio Experiences
+      signatureServices: [
+        {
+          title: "Bespoke Cut & Finish",
+          subtitle: "Sample Experience • Editable",
+          description: "A consultative precision haircut paired with a signature blow-dry finish tailored to your daily routine.",
+          image: "https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=900&q=85",
+          serviceLink: "Haircut"
+        },
+        {
+          title: "Dimensional Hair Colouring",
+          subtitle: "Sample Experience • Editable",
+          description: "Multi-tonal colour placement and shine-enhancing care crafted for soft, natural-looking dimension.",
+          image: "https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=900&q=85",
+          serviceLink: "Hair Colour"
+        },
+        {
+          title: "Restorative Hair Spa Ritual",
+          subtitle: "Sample Experience • Editable",
+          description: "A deeply relaxing spa ritual aimed at nourishing dry strands and restoring effortless softness.",
+          image: "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=900&q=85",
+          serviceLink: "Hair Spa"
+        },
+        {
+          title: "Editorial & Occasion Makeup",
+          subtitle: "Sample Experience • Editable",
+          description: "Refined, camera-ready makeup artistry tailored to your outfit, lighting, and personal comfort.",
+          image: "https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=900&q=85",
+          serviceLink: "Makeup"
+        }
+      ],
+
+      // Portfolio Gallery (Demo Visuals)
+      portfolio: [
+        { title: "Precision Cut & Blow-Dry", category: "Hair", image: "https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=1000&q=85" },
+        { title: "Dimensional Brunette Tone", category: "Colour", image: "https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=1000&q=85" },
+        { title: "Soft Occasion Makeup", category: "Makeup", image: "https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=1000&q=85" },
+        { title: "Minimalist Salon Lounge", category: "Studio", image: "https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=1000&q=85" },
+        { title: "Effortless Waves Styling", category: "Hair", image: "https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=1000&q=85" },
+        { title: "Luxury Styling Stations", category: "Studio", image: "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1000&q=85" }
+      ],
+
+      // 3 Editable Packages (No invented prices or fake discounts)
+      packages: [
+        {
+          name: "Essential Grooming",
+          price: "₹ — / Upon Consultation",
+          note: "Editable Demo Price",
+          featured: false,
+          features: [
+            "Consultation & precision haircut",
+            "Refreshing hair wash & blow-dry",
+            "Basic grooming add-on (Editable)",
+            "Custom recommendations"
+          ]
+        },
+        {
+          name: "Signature Hair & Glow",
+          price: "₹ — / Upon Consultation",
+          note: "Editable Demo Price",
+          featured: true,
+          features: [
+            "Restorative hair spa ritual",
+            "Haircut or signature styling finish",
+            "Calming skincare facial option",
+            "Personalized home-care guidance"
+          ]
+        },
+        {
+          name: "Occasion Ready Package",
+          price: "₹ — / Upon Consultation",
+          note: "Editable Demo Price",
+          featured: false,
+          features: [
+            "Occasion makeup application",
+            "Coordinated hair styling",
+            "Skin prep before makeup",
+            "Optional add-ons (Editable)"
+          ]
+        }
+      ],
+
+      // Why Choose Us (4 pillars)
+      whyChooseUs: [
+        { icon: "fa-scissors", title: "Modern Techniques", text: "Contemporary cutting, colouring, and styling tailored to individual preferences." },
+        { icon: "fa-shield-halved", title: "Hygiene & Care", text: "Clean stations, fresh tools, and thoughtful attention to every guest." },
+        { icon: "fa-comments", title: "Tailored Consultation", text: "Clear conversations before every service so you feel confident in your look." },
+        { icon: "fa-spa", title: "Relaxed Studio Ambience", text: "A warm, unhurried atmosphere designed for comfort in Sector 17, Gurugram." }
+      ],
+
+      // FAQs (clearly noting editable demo answers)
+      faqs: [
+        {
+          question: "How do I book an appointment at Luckshays Studio?",
+          answer: "Use the appointment booking form above to select your service, preferred date, and time window. Once submitted, your enquiry is formatted for WhatsApp or direct phone confirmation."
+        },
+        {
+          question: "What are the studio's opening hours?",
+          answer: "Opening hours are currently listed as a demo placeholder ('Timings to be updated'). Please update STUDIO_CONFIG.timings or call +91 77909 89370 to confirm daily timings."
+        },
+        {
+          question: "Are the package prices final?",
+          answer: "No real prices are listed in this demo preview. All package amounts are placeholders ('₹ — / Upon Consultation') pending verified studio pricing."
+        },
+        {
+          question: "Can I request a consultation before hair colouring or treatments?",
+          answer: "Yes. Mention your hair goals in the booking form's message box so the studio can plan a tailored consultation. (Demo policy answer — editable.)"
+        }
+      ]
+    };
+
+    // ==================== HELPERS ====================
+    function buildWaUrl(text) {
+      return `https://wa.me/${STUDIO_CONFIG.whatsappNumber.replace(/[^\d]/g, "")}?text=${encodeURIComponent(text)}`;
+    }
+
+    // Bind static config fields
+    document.getElementById("booking-phone-link").textContent = STUDIO_CONFIG.phone;
+    document.getElementById("contact-location").textContent = STUDIO_CONFIG.location;
+    document.getElementById("contact-phone").textContent = STUDIO_CONFIG.phone;
+    document.getElementById("contact-email").textContent = STUDIO_CONFIG.email;
+    document.getElementById("contact-timings").textContent = STUDIO_CONFIG.timings;
+    document.getElementById("footer-location").textContent = STUDIO_CONFIG.location;
+    document.getElementById("footer-timings").textContent = STUDIO_CONFIG.timings;
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    if (STUDIO_CONFIG.whatsappConfirmed) {
+      document.getElementById("wa-config-notice").classList.add("hidden");
+    }
+
+    // ==================== MOBILE MENU ====================
+    const mobileMenuBtn = document.getElementById("mobile-menu-btn");
+    const mobileMenu = document.getElementById("mobile-menu");
+    mobileMenuBtn.addEventListener("click", () => {
+      const hidden = mobileMenu.classList.toggle("hidden");
+      mobileMenuBtn.setAttribute("aria-expanded", String(!hidden));
+      mobileMenuBtn.innerHTML = hidden ? '<i class="fa-solid fa-bars text-lg"></i>' : '<i class="fa-solid fa-xmark text-lg"></i>';
+    });
+    document.querySelectorAll(".mobile-link").forEach((link) => {
+      link.addEventListener("click", () => {
+        mobileMenu.classList.add("hidden");
+        mobileMenuBtn.setAttribute("aria-expanded", "false");
+        mobileMenuBtn.innerHTML = '<i class="fa-solid fa-bars text-lg"></i>';
+      });
+    });
+
+    // ==================== SERVICES + FILTER + DROPDOWN ====================
+    const serviceFilters = document.getElementById("service-filters");
+    const servicesGrid = document.getElementById("services-grid");
+    const serviceSelect = document.getElementById("serviceSelect");
+
+    serviceSelect.innerHTML = [
+      ...STUDIO_CONFIG.services.map((s) => s.title),
+      ...STUDIO_CONFIG.packages.map((p) => p.name)
+    ].map((opt) => `<option value="${opt}">${opt}</option>`).join("");
+
+    function preselectAndScroll(serviceName) {
+      serviceSelect.value = serviceName;
+      document.getElementById("booking").scrollIntoView({ behavior: "smooth" });
+    }
+
+    const svcCategories = ["All", ...new Set(STUDIO_CONFIG.services.map((s) => s.category))];
+    let activeSvcCat = "All";
+
+    function renderServiceFilters() {
+      serviceFilters.innerHTML = svcCategories.map((cat) => {
+        const active = cat === activeSvcCat;
+        return `<button type="button" data-cat="${cat}" class="px-5 py-2 rounded-full text-xs uppercase tracking-widest font-semibold border transition-all ${
+          active ? "bg-charcoal-deep text-gold-light border-charcoal-deep" : "bg-white text-charcoal/80 border-beige-warm hover:border-gold"
+        }">${cat}</button>`;
+      }).join("");
+      serviceFilters.querySelectorAll("button").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activeSvcCat = btn.getAttribute("data-cat");
+          renderServiceFilters();
+          renderServices();
+        });
+      });
+    }
+
+    function renderServices() {
+      const items = activeSvcCat === "All"
+        ? STUDIO_CONFIG.services
+        : STUDIO_CONFIG.services.filter((s) => s.category === activeSvcCat);
+
+      servicesGrid.innerHTML = items.map((s) => `
+        <article class="group bg-white rounded-3xl overflow-hidden border border-beige-warm/70 shadow-sm hover:shadow-editorial hover:-translate-y-1 transition-all duration-300 flex flex-col">
+          <div class="relative h-52 overflow-hidden bg-beige">
+            <img src="${s.image}" alt="${s.title}" loading="lazy"
+              onerror="this.src='https://placehold.co/600x450/E8DFD1/1C1C1E?text=${encodeURIComponent(s.title)}'"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-charcoal-deep/80 text-gold-pale text-[10px] uppercase tracking-wider font-semibold">Demo Visual</span>
+          </div>
+          <div class="p-5 flex flex-col flex-grow">
+            <p class="text-[10px] uppercase tracking-widest text-gold-dark font-bold mb-1">${s.category}</p>
+            <h3 class="font-serif text-2xl font-semibold text-charcoal mb-2">${s.title}</h3>
+            <p class="text-xs text-charcoal/75 leading-relaxed flex-grow mb-5">${s.description}</p>
+            <button type="button" data-service="${s.title}" class="book-svc-btn w-full py-2.5 rounded-full border border-charcoal/20 text-charcoal hover:bg-charcoal-deep hover:text-gold-light hover:border-charcoal-deep text-xs uppercase tracking-widest font-semibold transition-all">
+              Book Service
+            </button>
+          </div>
+        </article>
+      `).join("");
+
+      servicesGrid.querySelectorAll(".book-svc-btn").forEach((btn) => {
+        btn.addEventListener("click", () => preselectAndScroll(btn.getAttribute("data-service")));
+      });
+    }
+
+    renderServiceFilters();
+    renderServices();
+
+    // ==================== SIGNATURE SERVICES ====================
+    document.getElementById("signature-grid").innerHTML = STUDIO_CONFIG.signatureServices.map((sig) => `
+      <article class="group relative rounded-3xl overflow-hidden border border-white/10 bg-charcoal shadow-2xl grid sm:grid-cols-12">
+        <div class="sm:col-span-5 relative h-64 sm:h-auto overflow-hidden">
+          <img src="${sig.image}" alt="${sig.title}" loading="lazy"
+            onerror="this.src='https://placehold.co/600x700/1C1C1E/C5A869?text=Signature+Demo'"
+            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+          <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-charcoal-deep/85 text-gold-pale text-[10px] uppercase tracking-wider font-semibold">Demo</span>
+        </div>
+        <div class="sm:col-span-7 p-7 flex flex-col justify-between space-y-4">
+          <div>
+            <p class="text-[10px] uppercase tracking-[0.2em] text-gold-light font-semibold mb-1.5">${sig.subtitle}</p>
+            <h3 class="font-serif text-2xl sm:text-3xl font-medium text-ivory mb-2">${sig.title}</h3>
+            <p class="text-sm text-beige/75 leading-relaxed">${sig.description}</p>
+          </div>
+          <button type="button" data-service="${sig.serviceLink}" class="sig-book-btn self-start inline-flex items-center gap-2 text-xs uppercase tracking-widest text-gold-light hover:text-ivory font-semibold transition-colors">
+            <span>Book This Experience</span>
+            <i class="fa-solid fa-arrow-right text-[11px]"></i>
+          </button>
+        </div>
+      </article>
+    `).join("");
+
+    document.querySelectorAll(".sig-book-btn").forEach((b) => {
+      b.addEventListener("click", () => preselectAndScroll(b.getAttribute("data-service")));
+    });
+
+    // ==================== PORTFOLIO GALLERY + LIGHTBOX ====================
+    const galleryFilters = document.getElementById("gallery-filters");
+    const galleryGrid = document.getElementById("gallery-grid");
+    const galCats = ["All", ...new Set(STUDIO_CONFIG.portfolio.map((p) => p.category))];
+    let activeGalCat = "All";
+    let currentFiltered = [...STUDIO_CONFIG.portfolio];
+    let currentLightboxIndex = 0;
+
+    function renderGalleryFilters() {
+      galleryFilters.innerHTML = galCats.map((cat) => {
+        const active = cat === activeGalCat;
+        return `<button type="button" data-cat="${cat}" class="px-5 py-2 rounded-full text-xs uppercase tracking-widest font-semibold border transition-all ${
+          active ? "bg-charcoal-deep text-gold-light border-charcoal-deep" : "bg-white text-charcoal/80 border-beige-warm hover:border-gold"
+        }">${cat}</button>`;
+      }).join("");
+      galleryFilters.querySelectorAll("button").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activeGalCat = btn.getAttribute("data-cat");
+          renderGalleryFilters();
+          renderGallery();
+        });
+      });
+    }
+
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImg = document.getElementById("lightbox-img");
+    const lightboxCaption = document.getElementById("lightbox-caption");
+    const lightboxMeta = document.getElementById("lightbox-meta");
+
+    function updateLightbox() {
+      const item = currentFiltered[currentLightboxIndex];
+      if (!item) return;
+      lightboxImg.src = item.image;
+      lightboxImg.alt = item.title;
+      lightboxCaption.textContent = item.title;
+      lightboxMeta.textContent = `${item.category} • Demo Visual (${currentLightboxIndex + 1} / ${currentFiltered.length})`;
+    }
+
+    function renderGallery() {
+      currentFiltered = activeGalCat === "All"
+        ? STUDIO_CONFIG.portfolio
+        : STUDIO_CONFIG.portfolio.filter((p) => p.category === activeGalCat);
+
+      galleryGrid.innerHTML = currentFiltered.map((p, idx) => `
+        <button type="button" data-idx="${idx}"
+          class="gal-item group relative rounded-3xl overflow-hidden shadow-sm hover:shadow-editorial border border-beige-warm/70 bg-charcoal-deep text-left focus:outline-none focus:ring-2 focus:ring-gold">
+          <img src="${p.image}" alt="${p.title}" loading="lazy"
+            onerror="this.src='https://placehold.co/900x700/1C1C1E/C5A869?text=Demo+Visual'"
+            class="w-full h-72 object-cover group-hover:scale-105 group-hover:opacity-80 transition-all duration-700" />
+          <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-charcoal-deep/80 text-gold-pale text-[10px] uppercase tracking-wider font-semibold">Demo Visual</span>
+          <div class="absolute inset-0 bg-gradient-to-t from-charcoal-deep/85 via-transparent to-transparent flex items-end p-6">
+            <div>
+              <span class="block text-[10px] uppercase tracking-[0.2em] text-gold-light font-semibold">${p.category}</span>
+              <span class="font-serif text-xl text-ivory">${p.title}</span>
+            </div>
+          </div>
+        </button>
+      `).join("");
+
+      galleryGrid.querySelectorAll(".gal-item").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          currentLightboxIndex = Number(btn.getAttribute("data-idx"));
+          updateLightbox();
+          lightbox.classList.remove("hidden");
+        });
+      });
+    }
+
+    renderGalleryFilters();
+    renderGallery();
+
+    document.getElementById("lightbox-close").addEventListener("click", () => lightbox.classList.add("hidden"));
+    document.getElementById("lightbox-prev").addEventListener("click", () => {
+      currentLightboxIndex = (currentLightboxIndex - 1 + currentFiltered.length) % currentFiltered.length;
+      updateLightbox();
+    });
+    document.getElementById("lightbox-next").addEventListener("click", () => {
+      currentLightboxIndex = (currentLightboxIndex + 1) % currentFiltered.length;
+      updateLightbox();
+    });
+    lightbox.addEventListener("click", (e) => { if (e.target === lightbox) lightbox.classList.add("hidden"); });
+    document.addEventListener("keydown", (e) => {
+      if (lightbox.classList.contains("hidden")) return;
+      if (e.key === "Escape") lightbox.classList.add("hidden");
+      if (e.key === "ArrowLeft") document.getElementById("lightbox-prev").click();
+      if (e.key === "ArrowRight") document.getElementById("lightbox-next").click();
+    });
+
+    // ==================== PACKAGES ====================
+    document.getElementById("packages-grid").innerHTML = STUDIO_CONFIG.packages.map((pkg) => `
+      <div class="rounded-3xl p-8 flex flex-col justify-between transition-all ${
+        pkg.featured
+          ? "bg-charcoal-deep text-ivory border border-gold/60 shadow-2xl md:-translate-y-2"
+          : "bg-white text-charcoal border border-beige-warm/70 shadow-sm"
+      }">
+        <div>
+          <span class="inline-block px-3 py-1 rounded-full text-[10px] uppercase tracking-widest font-bold mb-5 ${
+            pkg.featured ? "bg-gold text-charcoal-deep" : "bg-beige-light text-gold-dark"
+          }">${pkg.featured ? "Signature Selection" : "Editable Package"}</span>
+          <h3 class="font-serif text-3xl font-medium mb-2">${pkg.name}</h3>
+          <p class="font-serif text-2xl font-semibold ${pkg.featured ? "text-gold-light" : "text-charcoal"}">${pkg.price}</p>
+          <p class="text-[11px] uppercase tracking-wider mt-1 mb-6 ${pkg.featured ? "text-beige/65" : "text-gold-dark"}">${pkg.note}</p>
+          <ul class="space-y-3 text-sm ${pkg.featured ? "text-beige/85" : "text-charcoal/80"}">
+            ${pkg.features.map((f) => `<li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-gold mt-1 text-xs"></i><span>${f}</span></li>`).join("")}
+          </ul>
+        </div>
+        <button type="button" data-service="${pkg.name}" class="pkg-book-btn mt-8 w-full py-3.5 rounded-full text-xs uppercase tracking-widest font-semibold transition-all ${
+          pkg.featured
+            ? "bg-gold hover:bg-gold-light text-charcoal-deep"
+            : "bg-charcoal-deep hover:bg-charcoal text-gold-light"
+        }">
+          Enquire About Package
+        </button>
+      </div>
+    `).join("");
+
+    document.querySelectorAll(".pkg-book-btn").forEach((b) => {
+      b.addEventListener("click", () => preselectAndScroll(b.getAttribute("data-service")));
+    });
+
+    // ==================== WHY CHOOSE US ====================
+    document.getElementById("why-grid").innerHTML = STUDIO_CONFIG.whyChooseUs.map((w) => `
+      <div class="bg-white rounded-3xl p-7 border border-beige-warm/70 shadow-sm text-center">
+        <div class="w-12 h-12 rounded-full border border-gold/40 bg-beige-light text-gold-dark flex items-center justify-center mx-auto mb-4">
+          <i class="fa-solid ${w.icon} text-lg"></i>
+        </div>
+        <h3 class="font-serif text-2xl font-semibold text-charcoal mb-2">${w.title}</h3>
+        <p class="text-xs text-charcoal/75 leading-relaxed">${w.text}</p>
+      </div>
+    `).join("");
+
+    // ==================== FAQ ACCORDION ====================
+    const faqList = document.getElementById("faq-list");
+    faqList.innerHTML = STUDIO_CONFIG.faqs.map((f, idx) => `
+      <div class="faq-item bg-white rounded-2xl border border-beige-warm/70 overflow-hidden ${idx === 0 ? "open" : ""}">
+        <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-serif text-xl font-semibold text-charcoal">
+          <span>${f.question}</span>
+          <span class="faq-plus w-8 h-8 rounded-full border border-gold/40 text-gold-dark flex items-center justify-center shrink-0 transition-transform duration-300">
+            <i class="fa-solid fa-plus text-xs"></i>
+          </span>
+        </button>
+        <div class="faq-body">
+          <p class="px-6 pb-6 text-sm text-charcoal/75 leading-relaxed">${f.answer}</p>
+        </div>
+      </div>
+    `).join("");
+
+    faqList.querySelectorAll(".faq-trigger").forEach((btn) => {
+      btn.addEventListener("click", () => btn.closest(".faq-item").classList.toggle("open"));
+    });
+
+    // ==================== BOOKING FORM SUBMIT ====================
+    const bookingResult = document.getElementById("booking-result");
+    const bookingPreviewText = document.getElementById("booking-preview-text");
+    const copyEnquiryBtn = document.getElementById("copy-enquiry-btn");
+    const openWaAnywayLink = document.getElementById("open-wa-anyway-link");
+
+    document.getElementById("booking-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("customerName").value.trim();
+      const phone = document.getElementById("customerPhone").value.trim();
+      const service = document.getElementById("serviceSelect").value;
+      const date = document.getElementById("prefDate").value || "Not specified";
+      const time = document.getElementById("prefTime").value;
+      const notes = document.getElementById("bookingMessage").value.trim() || "None";
+
+      const errName = document.getElementById("err-name");
+      const errPhone = document.getElementById("err-phone");
+      let ok = true;
+      if (!name) { errName.classList.remove("hidden"); ok = false; } else { errName.classList.add("hidden"); }
+      if (!phone || phone.replace(/\D/g, "").length < 8) { errPhone.classList.remove("hidden"); ok = false; } else { errPhone.classList.add("hidden"); }
+      if (!ok) return;
+
+      const enquiryMsg =
+        `Hello ${STUDIO_CONFIG.name} (${STUDIO_CONFIG.location}),\n` +
+        `I would like to book an appointment:\n\n` +
+        `Name: ${name}\n` +
+        `Phone: ${phone}\n` +
+        `Service: ${service}\n` +
+        `Preferred Date: ${date}\n` +
+        `Preferred Time: ${time}\n` +
+        `Message: ${notes}`;
+
+      const waUrl = buildWaUrl(enquiryMsg);
+      bookingPreviewText.textContent = enquiryMsg;
+      openWaAnywayLink.href = waUrl;
+      bookingResult.classList.remove("hidden");
+
+      if (STUDIO_CONFIG.whatsappConfirmed) {
+        document.getElementById("booking-result-title").textContent = "Opening WhatsApp with your enquiry...";
+        window.open(waUrl, "_blank", "noopener,noreferrer");
+      } else {
+        document.getElementById("booking-result-title").textContent = "Enquiry Ready (Preview Mode — WhatsApp Unconfirmed)";
+      }
+    });
+
+    copyEnquiryBtn.addEventListener("click", () => {
+      const ta = document.createElement("textarea");
+      ta.value = bookingPreviewText.textContent;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      document.body.removeChild(ta);
+      copyEnquiryBtn.textContent = "Copied!";
+      setTimeout(() => { copyEnquiryBtn.textContent = "Copy Enquiry"; }, 1800);
+    });
+
+    // ==================== FLOATING WHATSAPP BUTTON ====================
+    const waModal = document.getElementById("wa-modal");
+    const defaultWaText = `Hello ${STUDIO_CONFIG.name} (Sector 17, Gurugram), I would like to enquire about an appointment.`;
+    document.getElementById("wa-modal-open").href = buildWaUrl(defaultWaText);
+
+    document.getElementById("floating-wa-btn").addEventListener("click", () => {
+      if (STUDIO_CONFIG.whatsappConfirmed) {
+        window.open(buildWaUrl(defaultWaText), "_blank", "noopener,noreferrer");
+      } else {
+        waModal.classList.remove("hidden");
+      }
+    });
+    document.getElementById("wa-modal-close").addEventListener("click", () => waModal.classList.add("hidden"));
+    waModal.addEventListener("click", (e) => { if (e.target === waModal) waModal.classList.add("hidden"); });
+
+    // ==================== SCROLL REVEAL ====================
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+  </script>
+</body>
+</html>
